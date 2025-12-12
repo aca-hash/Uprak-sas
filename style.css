@@ -130,6 +130,72 @@ section{
     padding: 5rem 9% 5rem;
 }
 
+#menu-toggle {
+    display: none;
+}
+
+.menu-icon {
+    display: none;
+    font-size: 3rem;
+    color: white;
+    cursor: pointer;
+}
+
+@media (max-width: 995px) {
+
+    .menu-icon {
+        display: block;
+    }
+
+    nav {
+        position: absolute;
+        top: 100%;
+        right: -100%;
+        width: 70%;
+        background: #111;
+        border-left: 3px solid #3b82f6;
+        border-bottom: 3px solid #3b82f6;
+        border-bottom-left-radius: 2rem;
+        padding: 2rem;
+        transition: 0.3s ease;
+        display: block;
+    }
+
+    nav a {
+        display: block;
+        margin: 2rem 0;
+        font-size: 2rem;
+    }
+
+    #menu-toggle:checked ~ nav {
+        right: 0;
+    }
+
+    .home {
+        flex-direction: column;
+        text-align: center;
+        gap: 3rem;
+    }
+
+    .skills-box,
+    .project-box,
+    .contact-boxes {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skill-card,
+    .project-card,
+    .contact-item {
+        width: 80%;
+    }
+
+    .home-img img {
+        width: 55vw;
+    }
+}
+
+
 .home{
     display: flex;
     justify-content: center;
@@ -234,13 +300,6 @@ span{
 
 .skills{
     padding: 5rem 9%;
-}
-
-.skills-box {
-    display: flex;
-    gap: 20px;
-    justify-content: center;
-    margin-top: 20px;
 }
 
 .skill-card {

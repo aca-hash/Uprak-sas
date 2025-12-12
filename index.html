@@ -14,8 +14,11 @@
 <header>
     <a href="#" class="logo">Rafka</a>
 
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
     <nav>
-        <a href="#home" class="">Home</a>
+        <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#profile">My Profile</a>
         <a href="#skills">Skills</a>
@@ -23,6 +26,7 @@
         <a href="#contact">Contact</a>
     </nav>
 </header>
+
 
 <section class="home" id="home">
     <div class="home-img">
@@ -77,19 +81,16 @@
 
     <div class="skills-box">
 
-        <!-- HTML -->
         <div class="skill-card zoom" onclick="openModal('htmlModal')">
             <i class="fa-brands fa-html5"></i>
             <h3>HTML</h3>
         </div>
 
-        <!-- CSS -->
         <div class="skill-card zoom" onclick="openModal('cssModal')">
             <i class="fa-brands fa-css3-alt"></i>
             <h3>CSS</h3>
         </div>
 
-        <!-- Canva -->
         <div class="skill-card zoom" onclick="openModal('canvaModal')">
             <i class="fa-solid fa-paintbrush"></i>
             <h3>Desain Canva</h3>
@@ -97,32 +98,6 @@
 
     </div>
 </section>
-
-<!-- Modal HTML -->
-<div class="modal" id="htmlModal">
-    <div class="modal-content">
-        <span class="close" onclick="closeModal('htmlModal')">&times;</span>
-        <h2>HTML</h2>
-        <p>HTML adalah struktur dasar dari sebuah website. Digunakan untuk membuat layout dan konten.</p>
-    </div>
-</div>
-
-<div class="modal" id="cssModal">
-    <div class="modal-content">
-        <span class="close" onclick="closeModal('cssModal')">&times;</span>
-        <h2>CSS</h2>
-        <p>CSS adalah bahasa untuk memperindah tampilan website, seperti warna, layout, animasi.</p>
-    </div>
-</div>
-
-<div class="modal" id="canvaModal">
-    <div class="modal-content">
-        <span class="close" onclick="closeModal('canvaModal')">&times;</span>
-        <h2>Desain Canva</h2>
-        <p>Canva digunakan untuk membuat desain poster, banner, dan visual kreatif lainnya.</p>
-    </div>
-</div>
-
 
 <section class="projects" id="projects">
     <h1 class="heading"><span>Projects</span></h1>
